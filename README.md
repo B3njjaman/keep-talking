@@ -2,7 +2,7 @@
 
 Apuntes de estudio en español sobre cómo funcionan los modelos de lenguaje, de contar letras a los agentes.
 
-![Línea de tiempo de los modelos de lenguaje: Markov en 1913, Shannon en 1948, ELIZA en 1966, la traducción estadística en 1990, la red de Bengio en 2003, word2vec en 2013, seq2seq y atención en 2014, el Transformer en 2017, GPT y BERT en 2018, GPT-3 en 2020, ChatGPT en 2022, los modelos que razonan en 2024 y los agentes en 2025](imagenes/linea-de-tiempo.png)
+![Línea de tiempo de los modelos de lenguaje: Markov en 1913, Shannon en 1948, ELIZA en 1966, la traducción estadística en 1990, la red de Bengio en 2003, word2vec en 2013, seq2seq y atención en 2014, el Transformer en 2017, GPT y BERT en 2018, GPT-3 en 2020, ChatGPT en 2022, los modelos que razonan en 2024 y los agentes de hoy](imagenes/linea-de-tiempo.png)
 
 > *For millions of years mankind lived just like the animals. Then something happened which unleashed the power of our imagination. We learned to talk.*
 
@@ -35,7 +35,7 @@ pip install -r requirements.txt
 jupyter notebook
 ```
 
-Están corridos con Python 3.11, NumPy 2.4, Matplotlib 3.10 y tokenizers 0.22. El notebook de BPE tarda cerca de un minuto en aprender sus 1.000 fusiones. Para la parte de GPT-2 se descarga de Hugging Face solo el archivo del tokenizador, no el modelo.
+Están corridos con Python 3.11, NumPy 2.4, Matplotlib 3.10 y tokenizers 0.22. El notebook de BPE tarda uno o dos minutos en aprender sus 1.000 fusiones. Para la parte de GPT-2 se descarga de Hugging Face solo el archivo del tokenizador, no el modelo.
 
 ## La ruta
 
